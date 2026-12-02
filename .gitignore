@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment / secrets — keys must NEVER live in this repo
+.env
+*.key
+
+# Editors
+.idea/
+.vscode/
